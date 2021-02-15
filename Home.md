@@ -1,0 +1,3 @@
+# Welcome to the kOS-KASM wiki!
+
+kOS-KASM, or just KASM for short, is the unofficial assembler for kOS's internal machine code. The KASM project also relies on another project called [klinker](https://github.com/newcomb-luke/kOS-KLinker) which links the object files that are produced by KASM. Another tool that is almost essential is the KSM file and KO file reader [KDump](https://github.com/newcomb-luke/KDump).
